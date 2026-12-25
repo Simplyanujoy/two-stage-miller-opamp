@@ -1,0 +1,16 @@
+Unity-gain step response and slew rate
+.include opamp.inc
+Vdd vdd 0 1.8
+Vin inp 0 pulse(0.6 1.2 100n 1n 1n 450n 1u)
+X1 inp out out vdd opamp
+CL out 0 {cload}
+.control
+tran 1n 1u
+meas tran trise trig v(out) val=0.72 rise=1 targ v(out) val=1.08 rise=1
+meas tran tfall trig v(out) val=1.08 fall=1 targ v(out) val=0.72 fall=1
+let srp=0.36/trise/1e6
+let srn=0.36/tfall/1e6
+print srp srn
+plot v(inp) v(out)
+.endc
+.end

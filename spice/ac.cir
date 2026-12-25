@@ -1,0 +1,23 @@
+Open-loop AC: gain, UGF, phase margin
+.include opamp.inc
+Vdd vdd 0 1.8
+Vin inp 0 dc 0.9 ac 1
+X1 inp inn out vdd opamp
+CL out 0 {cload}
+* L closes the loop for DC bias only; C grounds inn for AC
+Lfb out inn 1g
+Cfb inn 0 1k
+.control
+op
+print v(out)
+ac dec 100 10 1g
+let gain=db(v(out))
+let phase=180/pi*cph(v(out))
+meas ac a0 find gain at=10
+meas ac ugf when gain=0
+meas ac ph_ugf find phase when gain=0
+let pm=180+ph_ugf
+print pm
+plot gain phase
+.endc
+.end

@@ -1,0 +1,22 @@
+OP: {'x': 1.159, 'o1': 1.156, 'tail': 0.27, 'out': 0.9, 'bias': 0.587, 'z': 1.156} offset mV 0.057
+M1 I=5.82uA vov=0.180 vds=0.889 sat
+M2 I=5.82uA vov=0.180 vds=0.886 sat
+M3 I=5.82uA vov=0.191 vds=0.641 sat
+M4 I=5.82uA vov=0.191 vds=0.644 sat
+M5 I=11.64uA vov=0.137 vds=0.270 sat
+M6 I=71.65uA vov=0.194 vds=0.900 sat
+M7 I=71.65uA vov=0.137 vds=0.900 sat
+M8 I=12.00uA vov=0.137 vds=0.587 sat
+gain 70.5 dB, UGF 9.72 MHz, PM 79.1 deg
+CMRR 76.8 dB, PSRR+ 76.1 dB, power 172 uW
+SR+ 11.6  SR- 11.1 V/us
+unity-gain tracking range 0.44-1.64 V
+Cc=5e-13: UGF 18.31 MHz PM 68.3
+Cc=1e-12: UGF 9.72 MHz PM 79.1
+Cc=2e-12: UGF 4.95 MHz PM 84.7
+CL=1e-12: UGF 9.85 MHz PM 84.0
+CL=2e-12: UGF 9.72 MHz PM 79.1
+CL=5e-12: UGF 9.09 MHz PM 66.8
+Rz=1: UGF 9.74 MHz PM 74.1
+Rz=1430: UGF 9.72 MHz PM 79.1
+Rz=4300: UGF 9.90 MHz PM 88.8
