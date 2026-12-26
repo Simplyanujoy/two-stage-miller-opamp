@@ -52,5 +52,4 @@ All transistors are in saturation at the operating point. The tracking range is 
 A larger Cc trades bandwidth for phase margin, and a heavier load lowers the second pole.
 
 ## 6. Limitations
-No body effect, junction capacitances, velocity saturation, noise, mismatch, temperature or process corners. Expect different numbers with a real PDK.
-
+No body effect, junction capacitances, velocity saturation or noise analysis. Process corners and temperature are simplified shifts in mobility and Vt with an ideal reference current; mismatch covers only the input pair and mirror. These results are listed in the README and come from the Python solver only. Expect different numbers with a real PDK.
